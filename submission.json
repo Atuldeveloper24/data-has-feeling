@@ -1,0 +1,7 @@
+{
+  "prompt": "A high-detail, cinematic macro photograph of a human heart. The heart appears to be biologically real at first glance, but upon closer inspection, its tissues and valves are intricately woven from hundreds of small pieces of colorful plastic waste: weathered blue bottle caps, translucent nylon fishing lines, red synthetic fibers, and tiny jagged beads of white polystyrene. The plastic is integrated into the heart's anatomy, forming the ventricles and arteries. The lighting is soft and dramatic, reminiscent of a Rembrandt painting, set against a dark, moody parchment background. No text, no labels. The image is hauntingly beautiful, symbolizing the permanent integration of synthetic waste into the human essence. 8k resolution, textural detail, professional-grade photography.",
+  "model": "DALL·E 3",
+  "dataset_name": "Discovery and quantification of plastic particle pollution in human blood",
+  "dataset_url": "https://doi.org/10.1016/j.envint.2022.107199",
+  "insight": "Microplastics were detected in 80% of human blood samples tested, demonstrating that plastic pollution has moved beyond our environment and is now part of our internal biology."
+}
